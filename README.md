@@ -1,4 +1,4 @@
-# Analisis Klasifikasi Kondisi Daun Kelapa Sawit Menggunakan Metode Naive Bayes
+# Klasifikasi Kondisi Daun Kelapa Sawit Menggunakan Metode Naive Bayes
 
 ## Deskripsi
 Repository ini berisi source code dan dataset untuk klasifikasi kondisi daun kelapa sawit sehat dan sakit menggunakan metode Naive Bayes.
@@ -25,4 +25,3 @@ Naive Bayes
 
 ## Hasil Pengujian
 ![Confusion Matrix](gambar/confusion_matrix.png)
-![Hasil Uji](gambar/uji.jpg)
